@@ -81,6 +81,9 @@ IGNORE_KEYWORDS: tuple[str, ...] = (
     "TelegramNetworkError",
     "Telegram polling error (#1)",
     "Telegram polling error (#2)",
+    "Telegram polling error (#3)",
+    "Telegram polling error (#4)",
+    "Telegram polling error (#5)",
 )
 
 # 4. 高危关键字（即使进程仍为 RUNNING，命中即发高优先级告警，适合多 Bot 单进程架构）
